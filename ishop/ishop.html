@@ -112,9 +112,6 @@
       line-height: 1.5;
     }
 
-    .fade { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
-    .fade.on { opacity:1; transform:none; }
-
     @media (max-width: 768px) {
       .wrap { padding: 0 16px; }
       h2 { font-size: 22px; }
@@ -137,7 +134,10 @@
 <link rel="stylesheet" href="../css/mobile-menu.css?v=20261126-single-menu-toggle">
 <link rel="stylesheet" href="../css/glass-button.css?v=20261126-site-chrome">
 <link rel="stylesheet" href="../css/contact-footer.css?v=20261126-case-footer">
-<link rel="stylesheet" href="./ishop-v2.css?v=iask-frame">
+<script>
+  if ('IntersectionObserver' in window) document.documentElement.classList.add('scroll-reveal');
+</script>
+<link rel="stylesheet" href="./ishop-v2.css?v=admin-scroll-reveal">
 </head>
 <body id="top">
 
@@ -157,8 +157,8 @@
 <main class="case-content">
   <section class="s-hero" aria-labelledby="case-title">
     <div class="hero-copy">
-      <h1 id="case-title">Build Your Store<br>Sell with Ease</h1>
-      <p class="lead">iShop helps merchants run their own online stores. Shoppers can browse products, ask iAsk for styling suggestions, and choose delivery or store pickup at checkout.</p>
+      <h1 class="fade" id="case-title">Build Your Store<br>Sell with Ease</h1>
+      <p class="lead fade">iShop helps merchants run their own online stores. Shoppers can browse products, ask iAsk for styling suggestions, and choose delivery or store pickup at checkout.</p>
     </div>
   </section>
 
@@ -187,14 +187,14 @@
     </div>
   </section>
 
-  <div class="hero-opening" id="ishop-opening">
+  <div class="hero-opening fade" id="ishop-opening">
     <video class="ishop-cover-video" width="1920" height="1080" autoplay muted loop playsinline preload="metadata"
       poster="./img/hero-opening-poster.webp" aria-label="iShop introduction: What if you could open your store and run it from day one?">
       <source src="../img/ishop-cover-mobile.mp4?v=clear-logo" type="video/mp4">
     </video>
   </div>
 
-  <dl class="project-facts" aria-label="Project details">
+  <dl class="project-facts fade" aria-label="Project details">
     <div><dt>Platforms</dt><dd>iOS, Android, and Web Admin</dd></div>
     <div><dt>Role</dt><dd>Design Lead</dd></div>
     <div><dt>Timeline</dt><dd>2+ years · Multiple design phases</dd></div>
@@ -202,7 +202,7 @@
   </dl>
 
   <section class="case-section problem-solutions" aria-labelledby="problem-title">
-    <div class="problem-intro">
+    <div class="problem-intro fade">
       <h2 class="status-label problem-label" id="problem-title">Problem</h2>
       <div class="problem-copy">
         <p>Merchants often started selling on marketplaces because they could get online quickly. As their businesses grew, high fees, rigid templates and limited access to customer data made it harder to build a sales channel of their own.</p>
@@ -210,7 +210,7 @@
       </div>
       <p class="case-topic">Research synthesis</p>
     </div>
-    <div class="solution-grid">
+    <div class="solution-grid fade">
       <article class="solution-card">
         <h3 class="status-label">Merchant solution</h3>
         <p class="case-body">Merchants can launch their own branded store using ready-made sections and sell directly to customers without custom development. In iShop Admin, store teams can track pickup orders and low-stock alerts by location.</p>
@@ -223,13 +223,13 @@
   </section>
 
   <section class="case-section discovery" aria-labelledby="discovery-title">
-    <div class="section-copy">
+    <div class="section-copy fade">
       <h2 id="discovery-title">From Discovery to Purchase</h2>
       <p class="lead">Shoppers can browse the storefront or ask iAsk for recommendations, then pay directly from the product page.</p>
     </div>
-    <div class="discovery-row browse-demo">
+    <div class="discovery-row browse-demo fade">
       <video class="case-video" muted loop playsinline preload="none" width="864" height="1708"
-        poster="./img/v2/product-discovery.png" aria-label="Browse products and open a product page">
+        poster="./img/v2/product-discovery.png?v=uniform-phones" aria-label="Browse products and open a product page">
         <source src="./img/v2/product-discovery.mp4" type="video/mp4">
       </video>
       <div class="discovery-copy">
@@ -237,7 +237,7 @@
         <p class="lead">Shoppers can open a product from the storefront to see its price, sizes and colors.</p>
       </div>
     </div>
-    <div class="discovery-row iask-demo">
+    <div class="discovery-row iask-demo fade">
       <div class="discovery-copy">
         <h3>Style this item with iAsk</h3>
         <p class="iask-question">“What bottoms go with this tee?”</p>
@@ -250,10 +250,10 @@
       </video>
     </div>
     <div class="express">
-      <h3>Express payment</h3>
-      <div class="express-grid">
+      <h3 class="fade">Express payment</h3>
+      <div class="express-grid fade">
         <video class="case-video" muted loop playsinline preload="none" width="864" height="1708"
-          poster="./img/v2/apple-pay-quick-checkout.png" aria-label="Pay with Apple Pay directly from the product page">
+          poster="./img/v2/apple-pay-quick-checkout.png?v=uniform-phones" aria-label="Pay with Apple Pay directly from the product page">
           <source src="./img/v2/apple-pay-quick-checkout.mp4" type="video/mp4">
         </video>
         <aside class="callout checkout-lift" aria-label="Checkout results">
@@ -267,9 +267,9 @@
         <p class="apple-pay-note status-label">Apple Pay on the product page</p>
       </div>
     </div>
-    <div class="cart-review">
+    <div class="cart-review fade">
       <video class="case-video" muted loop playsinline preload="none" width="864" height="1708"
-          poster="./img/v2/cart-swipe-to-delete.png" aria-label="Swipe to remove a cart item and open the order summary">
+        poster="./img/v2/cart-swipe-to-delete.png?v=uniform-phones" aria-label="Swipe to remove a cart item and open the order summary">
           <source src="./img/v2/cart-swipe-to-delete.mp4" type="video/mp4">
         </video>
       <div class="cart-copy">
@@ -289,12 +289,12 @@
   </section>
 
   <section class="case-section fulfillment" aria-labelledby="fulfillment-title">
-    <div class="section-copy">
+    <div class="section-copy fade">
       <h2 id="fulfillment-title">From Online to In-Store</h2>
       <p class="lead">Shoppers can order online and collect their purchase in store.</p>
     </div>
     <div class="fulfillment-panel">
-      <div class="pickup-grid">
+      <div class="pickup-grid fade">
         <div class="pickup-copy">
           <p class="lead">At checkout, shoppers can choose home delivery or pick up their order at a nearby store.</p>
           <div class="pickup-availability">
@@ -307,13 +307,13 @@
           </div>
         </div>
         <video class="case-video" muted loop playsinline preload="none" width="864" height="1708"
-          poster="./img/v2/checkout-fulfilment-poster.png" aria-label="Switch from delivery to pickup and see store details">
+          poster="./img/v2/checkout-fulfilment-poster.png?v=uniform-phones" aria-label="Switch from delivery to pickup and see store details">
           <source src="./img/v2/checkout-fulfilment-and-pickup.mp4?v=c505fea2a4" type="video/mp4">
         </video>
       </div>
       <div class="stores-view">
-        <h3>In iShop Admin, store teams can see pickup order counts and low-stock alerts for each location.</h3>
-        <a class="stores-preview" href="./img/v2/admin-stores-overview.png" aria-label="Open the full-size iShop Admin Stores screenshot">
+        <h3 class="fade">In iShop Admin, store teams can see pickup order counts and low-stock alerts for each location.</h3>
+        <a class="stores-preview fade" href="./img/v2/admin-stores-overview.png" aria-label="Open the full-size iShop Admin Stores screenshot">
           <img src="./img/v2/admin-stores-overview.png" width="1073" height="797" loading="lazy"
             alt="iShop Admin Stores table with pickup orders, total revenue, and low-stock alerts by location">
         </a>
@@ -322,11 +322,11 @@
   </section>
 
   <section class="case-section component-library" aria-labelledby="component-title">
-    <div class="section-copy">
+    <div class="section-copy fade">
       <h2 id="component-title">UI kit</h2>
       <p class="lead">The mobile UI kit covers product discovery, cart and checkout. These examples show how selection, pricing and order status work across the shopping flow.</p>
     </div>
-    <a class="component-board" href="./img/v2/mobile-ui-kit.png" aria-label="Open the full-size iShop mobile component library">
+    <a class="component-board fade" href="./img/v2/mobile-ui-kit.png" aria-label="Open the full-size iShop mobile component library">
       <img class="component-board-overview" src="./img/v2/mobile-ui-kit.png" width="1200" height="800" loading="lazy"
         alt="iShop mobile UI kit with product cards, cart items, icon states, checkout actions, product options, delivery and pickup, payment methods, iAsk, order progress, and pickup totals">
       <div class="component-board-columns">
@@ -340,7 +340,7 @@
     </a>
   </section>
 
-  <section class="case-section impact" aria-labelledby="impact-title">
+  <section class="case-section impact fade" aria-labelledby="impact-title">
     <h2 id="impact-title">Impact</h2>
     <div class="lead">
       <p>Online pickup orders are linked to the store selected at checkout. In iShop Admin, store teams can see pickup order counts and low-stock alerts for each location.</p>
@@ -352,7 +352,7 @@
 <div class="wrap">
   <section style="padding: 80px 0; text-align:center;">
     <h2 class="fade" style="margin-bottom:16px;">See more of my work</h2>
-    <p class="lead case-body" style="max-width:600px; margin:0 auto 60px;">Explore more product design work, from a unified retail operations platform to AI-powered expense management.</p>
+    <p class="lead case-body fade" style="max-width:600px; margin:0 auto 60px;">Explore more product design work, from a unified retail operations platform to AI-powered expense management.</p>
     <div class="see-more-grid">
     <a class="fade" href="../ishop-admin/ishop-admin.html" style="display:inline-block; text-align:left; text-decoration:none; color:inherit; max-width:480px; width:100%;">
       <div style="border-radius:50px; overflow:hidden; background:var(--light-bg); margin-bottom:20px;">
@@ -400,15 +400,18 @@
 </footer>
 
 <script>
-  const obs = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        e.target.classList.add('on');
+  if (document.documentElement.classList.contains('scroll-reveal')) {
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('on');
+          observer.unobserve(entry.target);
+        }
       }
-    });
-  }, { threshold: 0.06 });
-  document.querySelectorAll('.fade').forEach(el => obs.observe(el));
+    }, { threshold: 0.06 });
 
+    document.querySelectorAll('.fade').forEach(element => observer.observe(element));
+  }
 </script>
 <script src="../js/cursor.js?v=20261119-cover-only" defer></script>
 <script src="../js/ishop-cover-video.js?v=4" defer></script>
