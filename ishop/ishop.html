@@ -71,10 +71,6 @@
     h2.sm { font-size: 34px; }
     .lead { font-size: 16px; color: var(--gray); line-height: 1.7; }
 
-    /* ── 1. HERO ── */
-    .s-hero { padding: 150px 0 0; }
-    .s-hero h1 { max-width: 480px; margin-bottom: 28px; }
-    .s-hero .lead { max-width: 745px; line-height: 22px; margin-bottom: 60px; }
     .hero-opening {
       width: 100%;
       aspect-ratio: 16 / 9;
@@ -116,244 +112,18 @@
       line-height: 1.5;
     }
 
-    /* ── 2. BRANDING ── */
-    .s-branding { padding: 80px 0; }
-
-    /* ── 3. PROJECT PHASES ── */
-    .s-phases { padding: 80px 0; }
-    .s-phases > h2 { margin-bottom: 36px; }
-
-    /* ── 4. PROBLEMS & SOLUTIONS ── */
-    .s-problems { padding: 0 0 60px; }
-    .problems-card {
-      background: var(--black);
-      border-radius: 80px;
-      padding: 72px 80px;
-      color: #fff;
-      margin: 0 -80px;
-    }
-    .personas-header {
-      display: grid;
-      grid-template-columns: 280px 1fr;
-      gap: 64px;
-      margin-bottom: 48px;
-      align-items: start;
-    }
-    .cards-3 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
-      margin-bottom: 60px;
-    }
-    .card-dark { background: #2A2A2A; border-radius: var(--radius-lg); padding: 28px; }
-    .card-light { background: #fff; border-radius: var(--radius-lg); padding: 28px; color: var(--black); }
-    .card-num { font-size: 13px; font-weight: 600; color: #6B7280; margin-bottom: 12px; }
-    .card-title { font-size: 17px; font-weight: 600; line-height: 1.4; margin-bottom: 32px; }
-    .card-dark .card-title { color: #fff; }
-    .card-desc { font-size: 14px; line-height: 1.65; }
-    .card-dark .card-desc { color: #9CA3AF; }
-    .card-light .card-desc { color: var(--gray); }
-    .solutions-label { color: #fff; margin-bottom: 24px; }
-
-    /* ── 5. USER PERSONAS ── */
-    .s-personas { padding: 80px 0; }
-    .personas-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-    .persona-card { display: flex; flex-direction: column; gap: 20px; }
-    .persona-top {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      background: #FAFAFA;
-      border-radius: 20px;
-      overflow: hidden;
-    }
-    .persona-photo { aspect-ratio: 1 / 1.1; background: #FAFAFA; overflow: hidden; }
-    .persona-photo img { width: 100%; height: 100%; object-fit: cover; }
-    .persona-meta {
-      padding: 40px 20px 20px 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-start;
-      background: #FAFAFA;
-    }
-    .persona-name { font-size: 16px; font-weight: 600; margin-bottom: 8px; }
-    .persona-role { font-size: 13px; color: var(--gray); line-height: 1.5; }
-    .persona-body { background: #FAFAFA; border-radius: 20px; padding: 40px; flex: 1; }
-    .persona-sub { font-size: 13px; font-weight: 600; color: var(--black); margin-bottom: 6px; margin-top: 14px; }
-    .persona-sub:first-child { margin-top: 0; }
-    .persona-body p { font-size: 13px; color: var(--gray); line-height: 1.55; }
-    .persona-body ul { list-style: disc; padding-left: 16px; }
-    .persona-body ul li { font-size: 13px; color: var(--gray); line-height: 1.55; margin-bottom: 3px; }
-
-    /* ── DIVIDER IMAGES ── */
-    .s-divider { padding: 80px 0; }
-    .divider-frame {
-      border-radius: 80px;
-      overflow: hidden;
-      position: relative;
-      aspect-ratio: 1200 / 660;
-      background: #C8CAC8;
-    }
-    .divider-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .divider-label { position: absolute; top: 36px; left: 40px; color: #fff; }
-
-    /* ── STYLEGUIDE ── */
-    .s-styleguide { padding: 80px 0; }
-    .s-styleguide > h2 { margin-bottom: 36px; }
-    .colors-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 10px; }
-    .color-swatch {
-      border-radius: 50px;
-      aspect-ratio: 1 / 1;
-      padding: 25px 30px;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-start;
-    }
-    .swatch-name { font-size: 14px; font-weight: 500; color: #fff; }
-    .swatch-hex { font-size: 13px; color: rgba(255,255,255,0.65); margin-top: 2px; }
-    .type-card {
-      background: var(--light-bg);
-      border-radius: 50px;
-      height: 455px;
-      padding: 48px 48px 48px 120px;
-      display: grid;
-      grid-template-columns: auto 1fr;
-      gap: 100px;
-      align-items: center;
-    }
-    .type-specimen { font-size: 180px; font-weight: 500; line-height: 1; color: var(--black); font-family: -apple-system, "SF Pro Display", "SF Pro Text", sans-serif; }
-    .type-name { font-size: 48px; font-weight: 500; margin-bottom: 14px; font-family: -apple-system, "SF Pro Display", "SF Pro Text", sans-serif; }
-    .type-chars { font-size: 20px; color: var(--gray); line-height: 1.85; font-family: -apple-system, "SF Pro Display", "SF Pro Text", sans-serif; }
-
-    /* ── UI KIT ── */
-    .s-uikit { padding: 80px 0; }
-    .uikit-header { display: grid; grid-template-columns: 200px 1fr; gap: 64px; margin-bottom: 40px; align-items: start; }
-    .uikit-img { border-radius: var(--radius-xl); overflow: hidden; aspect-ratio: 16 / 7; }
-    .uikit-img img { width: 100%; height: 100%; object-fit: contain; }
-
-    /* ── FEATURE SECTIONS ── */
-    .s-feature { padding: 80px 0; }
-    .feature-header { display: grid; grid-template-columns: 340px 1fr; gap: 64px; margin-bottom: 48px; align-items: start; }
-    .phones-row { display: flex; gap: 20px; justify-content: center; }
-    .phone-frame { flex: 1; min-width: 0; max-width: 272px; border-radius: 0; border: none; overflow: hidden; }
-    .phone-frame img { width: 100%; height: auto; display: block; }
-
-    /* ── DISCOVERY ── */
-    .s-discovery { padding: 80px 0; }
-
-    /* ── PRODUCT DETAILS ── */
-    .s-product { padding: 80px 0; }
-    .product-card { background: var(--light-bg); border-radius: 80px; padding: 72px 80px; margin: 0 -80px; }
-    .product-layout { display: flex; align-items: flex-start; justify-content: center; gap: 40px; }
-
-    /* ── iASK ── */
-    .iask-layout { display: grid; grid-template-columns: 272px 1fr; gap: 60px; align-items: center; }
-    .iask-content h2 { margin-bottom: 16px; }
-    .iask-content .lead { max-width: 100%; }
-    .iask-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 60px; }
-    .iask-card { background: var(--light-bg); border-radius: var(--radius-lg); padding: 20px 24px; }
-    .iask-card-title { font-size: 15px; font-weight: 600; color: var(--black); margin-bottom: 8px; }
-    .iask-card-desc { font-size: 13px; color: var(--gray); line-height: 1.55; }
-
-    /* ── iASK VIDEO ── */
-    /* mp4 has no alpha channel: clip the black background off the phone silhouette */
-    .phone-frame video { width: 100%; height: auto; display: block; clip-path: inset(0.2% 1.3% round 14% / 6.9%); }
-
-    /* ── STORE LOCATOR ── */
-    .s-store { padding: 80px 0; }
-    .store-layout { display: grid; grid-template-columns: 360px 1fr; gap: 60px; align-items: center; }
-    .cart-layout { display: grid; grid-template-columns: 1fr 360px; gap: 60px; align-items: center; }
-    .store-text h2 { margin-bottom: 20px; }
-    .store-phones { display: flex; gap: 20px; justify-content: flex-end; }
-
-    /* ── DYNAMIC ISLAND ── */
-    .s-dynamic { padding: 80px 0; }
-    .dynamic-title { font-size: 40px; font-weight: 500; line-height: 1.3; max-width: 100%; margin-bottom: 52px; }
-
-    /* ── REFLECTIONS ── */
-    .s-reflections { padding: 20px 0 80px; }
-    .reflections-header { display: grid; grid-template-columns: 320px 1fr; gap: 64px; margin-bottom: 56px; align-items: start; }
-    .reflections-body { display: flex; flex-direction: column; }
-    .reflections-item { font-size: 16px; color: var(--gray); line-height: 22px; padding: 20px 0; display: flex; gap: 12px; }
-    .reflections-bullet { color: var(--border); font-size: 18px; flex-shrink: 0; }
-
-    /* ── FADE ANIMATION ── */
     .fade { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
     .fade.on { opacity:1; transform:none; }
 
-    /* ── RESPONSIVE ── */
-
     @media (max-width: 768px) {
-      /* Layout */
       .wrap { padding: 0 16px; }
-      .nav-gradient { border-top-left-radius: 30px; border-top-right-radius: 30px; height: 200px; }
-
-      /* Typography */
-      h1 { font-size: 28px; }
       h2 { font-size: 22px; }
-      h2.sm { font-size: 22px; }
       .lead { font-size: 15px; }
-      .dynamic-title { font-size: 24px; margin-bottom: 32px; }
-
-      /* Hero */
-      .s-hero { padding: 120px 0 0; }
-
-      /* Sections */
-      .s-branding, .s-phases, .s-personas, .s-divider,
-      .s-styleguide, .s-uikit, .s-feature, .s-discovery,
-      .s-product, .s-store, .s-dynamic { padding: 48px 0; }
-      .s-reflections { padding: 0 0 48px; }
-
-      /* Grids → single col */
-      .cards-3,
-      .personas-grid,
-      .iask-cards,
-      .colors-row { grid-template-columns: 1fr; }
-      .feature-header,
-      .personas-header,
-      .store-layout,
-      .cart-layout,
-      .iask-layout,
-      .reflections-header,
-      .uikit-header { grid-template-columns: 1fr; gap: 20px; }
-
-      /* Problems & Solutions card */
-      .problems-card { margin: 0; border-radius: 40px; padding: 40px 24px; }
-
-      /* Product card */
-      .product-card { margin: 0; border-radius: 40px; padding: 40px 24px; }
-      .product-layout { flex-direction: column; align-items: center; gap: 32px; }
-      .product-layout .phones-row { margin-left: 0 !important; justify-content: center; }
-      .product-layout > div { width: 100% !important; }
-
-      /* Phone frames */
-      .phones-row, .store-phones { flex-wrap: wrap; justify-content: center; gap: 12px; }
-      .phone-frame { max-width: 160px; }
-
-      /* Cap all large border-radius at 40px */
-      .divider-frame { border-radius: 40px; }
-      .s-dynamic > div { border-radius: 40px !important; }
-      .nav-gradient { border-top-left-radius: 40px; border-top-right-radius: 40px; }
-      .color-swatch { border-radius: 12px; }
-
-      /* Type card — show only Aa */
-      .type-card { height: auto; padding: 40px 24px; grid-template-columns: 1fr; gap: 0; border-radius: 40px; justify-items: center; }
-      .type-specimen { font-size: 120px; }
-      .type-card > div { display: none; }
-
-      /* Persona */
-      .persona-body { padding: 24px; }
-
-      /* Reflections */
-      .reflections-header { margin-bottom: 24px; }
-
-      /* Metrics */
+      .nav-gradient { border-top-left-radius: 30px; border-top-right-radius: 30px; height: 200px; }
       .metrics-grid { grid-template-columns: repeat(2, 1fr); }
       .metric-value { font-size: 26px; }
-
-      /* See more */
       .see-more-link { max-width: 100%; }
     }
-
     /* Related projects: shared two-card layout across case studies. */
     .see-more-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 480px)); justify-content: center; gap: 48px; }
     .see-more-grid img { aspect-ratio: 4 / 3; object-fit: cover; }
@@ -367,6 +137,7 @@
 <link rel="stylesheet" href="../css/mobile-menu.css?v=20261126-single-menu-toggle">
 <link rel="stylesheet" href="../css/glass-button.css?v=20261126-site-chrome">
 <link rel="stylesheet" href="../css/contact-footer.css?v=20261126-case-footer">
+<link rel="stylesheet" href="./ishop-v2.css">
 </head>
 <body id="top">
 
@@ -383,11 +154,12 @@
   </nav>
 </header>
 
-<div class="wrap">
-
-  <section class="s-hero">
-    <h1 class="fade">Build Your Brand<br>Sell with Ease</h1>
-    <p class="lead fade">iShop is a scalable e-commerce platform that empowers merchants to build distinctive storefronts while delivering a seamless and high-conversion shopping experience.</p>
+<main class="case-content">
+  <section class="s-hero" aria-labelledby="case-title">
+    <div class="hero-copy">
+      <h1 id="case-title">Build Your Store<br>Sell with Ease</h1>
+      <p class="lead">iShop helps merchants run their own online stores. Shoppers can browse products, ask iAsk for styling suggestions, and choose delivery or store pickup at checkout.</p>
+    </div>
   </section>
 
   <section class="s-metrics">
@@ -400,7 +172,7 @@
       <div class="metric-card">
         <div class="metric-value">+45%</div>
         <div class="metric-label">Conversion rate lift</div>
-        <div class="metric-note">From checkout optimisation</div>
+        <div class="metric-note">From checkout optimization</div>
       </div>
       <div class="metric-card">
         <div class="metric-value">200+</div>
@@ -422,377 +194,178 @@
     </video>
   </div>
 
-  <section class="s-branding">
-    <div class="fade" style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
-      <img src="./img/branding-1.webp" alt="iSHOP branding" style="width:100%; display:block; border-radius:20px;" loading="lazy">
-      <img src="./img/branding-2.webp" alt="iSHOP branding" style="width:100%; display:block; border-radius:20px;" loading="lazy">
+  <dl class="project-facts" aria-label="Project details">
+    <div><dt>Platforms</dt><dd>iOS, Android, and Web Admin</dd></div>
+    <div><dt>Role</dt><dd>Design Lead</dd></div>
+    <div><dt>Timeline</dt><dd>2+ years · Multiple design phases</dd></div>
+    <div><dt>My contribution</dt><dd class="case-body">I designed the shopping flow from discovery to checkout and the pickup flow across the app and iShop Admin. I also built the mobile UI kit.</dd></div>
+  </dl>
+
+  <section class="case-section problem-solutions" aria-labelledby="problem-title">
+    <div class="problem-intro">
+      <h2 class="status-label problem-label" id="problem-title">Problem</h2>
+      <div class="problem-copy">
+        <p>Merchants often started selling on marketplaces because they could get online quickly. As their businesses grew, high fees, rigid templates and limited access to customer data made it harder to build a sales channel of their own.</p>
+        <p>Some shoppers came for one item and wanted to pay straight away. Others needed to choose which items to buy together. For store pickup, they also needed to know where their item was available and when they could collect it.</p>
+      </div>
+      <p class="case-topic">Research synthesis</p>
+    </div>
+    <div class="solution-grid">
+      <article class="solution-card">
+        <h3 class="status-label">Merchant solution</h3>
+        <p class="case-body">Merchants can launch their own branded store using ready-made sections and sell directly to customers without custom development. In iShop Admin, store teams can track pickup orders and low-stock alerts by location.</p>
+      </article>
+      <article class="solution-card">
+        <h3 class="status-label">Shopper solution</h3>
+        <p class="case-body">Shoppers can browse or ask iAsk for ideas, then buy a single item from its product page with express payment. In the cart, they can choose which items to buy together. For pickup, they can see which stores have their items and when to collect them.</p>
+      </article>
     </div>
   </section>
 
-  <section class="s-phases">
-    <h2 class="fade">Project phases</h2>
-    <img class="fade" src="./img/phases.webp" alt="Project phases" style="width:100%; display:block; border-radius:20px;" loading="lazy">
+  <section class="case-section discovery" aria-labelledby="discovery-title">
+    <div class="section-copy">
+      <h2 id="discovery-title">From Discovery to Purchase</h2>
+      <p class="lead">Shoppers can browse the storefront or ask iAsk for recommendations, then pay directly from the product page.</p>
+    </div>
+    <div class="discovery-row browse-demo">
+      <video class="case-video" muted loop playsinline preload="none" width="864" height="1708"
+        poster="./img/v2/product-discovery.png" aria-label="Browse products and open a product page">
+        <source src="./img/v2/product-discovery.mp4" type="video/mp4">
+      </video>
+      <div class="discovery-copy">
+        <h3>Browse the storefront</h3>
+        <p class="lead">Shoppers can open a product from the storefront to see its price, sizes and colors.</p>
+      </div>
+    </div>
+    <div class="discovery-row iask-demo">
+      <div class="discovery-copy">
+        <h3>Style this item with iAsk</h3>
+        <p class="iask-question">“What bottoms go with this tee?”</p>
+        <p class="lead">The shopper shares a tee and picks a polished look. iAsk suggests a structured plaid skirt to balance the relaxed fit and links to the skirt’s product page.</p>
+        <p class="case-body">For the merchant, that styling question is a chance to introduce a second product from the store.</p>
+      </div>
+      <video class="case-video" muted loop playsinline preload="none" width="864" height="1708"
+        poster="./img/v2/iask-styling-poster.png" aria-label="Ask for styling advice and open a recommended product">
+        <source src="./img/v2/iask-outfit-advice.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="express">
+      <h3>Express payment</h3>
+      <div class="express-grid">
+        <video class="case-video" muted loop playsinline preload="none" width="864" height="1708"
+          poster="./img/v2/apple-pay-quick-checkout.png" aria-label="Pay with Apple Pay directly from the product page">
+          <source src="./img/v2/apple-pay-quick-checkout.mp4" type="video/mp4">
+        </video>
+        <aside class="callout checkout-lift" aria-label="Checkout results">
+          <p class="callout-label">Checkout conversion rate</p>
+          <div class="callout-detail">
+            <p class="callout-value">+45%</p>
+            <div class="conversion-bars" aria-hidden="true"></div>
+            <p class="checkout-note">higher than before the redesign</p>
+          </div>
+        </aside>
+        <p class="apple-pay-note status-label">Apple Pay on the product page</p>
+      </div>
+    </div>
+    <div class="cart-review">
+      <video class="case-video" muted loop playsinline preload="none" width="864" height="1708"
+          poster="./img/v2/cart-swipe-to-delete.png" aria-label="Swipe to remove a cart item and open the order summary">
+          <source src="./img/v2/cart-swipe-to-delete.mp4" type="video/mp4">
+        </video>
+      <div class="cart-copy">
+        <h3>Review your cart</h3>
+        <p class="lead">Choose which items to buy together. Swipe left to remove an item, then open the order summary to check the total before paying.</p>
+        <div class="order-summary">
+          <h4>Order summary</h4>
+          <dl>
+            <div><dt>Quantity</dt><dd>1</dd></div>
+            <div><dt>Delivery</dt><dd>Free</dd></div>
+            <div><dt>Includes 19% VAT</dt><dd>26,34 €</dd></div>
+            <div class="order-total"><dt>Total</dt><dd>165,00 €</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
   </section>
 
-</div><!-- /wrap -->
+  <section class="case-section fulfillment" aria-labelledby="fulfillment-title">
+    <div class="section-copy">
+      <h2 id="fulfillment-title">From Online to In-Store</h2>
+      <p class="lead">Shoppers can order online and collect their purchase in store.</p>
+    </div>
+    <div class="fulfillment-panel">
+      <div class="pickup-grid">
+        <div class="pickup-copy">
+          <p class="lead">At checkout, shoppers can choose home delivery or pick up their order at a nearby store.</p>
+          <div class="pickup-availability">
+            <h3>Pickup availability</h3>
+            <p>Boxy Summer Jacket · Size M</p>
+            <dl>
+              <div><dt>Alexanderplatz</dt><dd>Ready tomorrow</dd></div>
+              <div><dt>Friedrichstraße</dt><dd>Ready in 2–3 days</dd></div>
+            </dl>
+          </div>
+        </div>
+        <video class="case-video" muted loop playsinline preload="none" width="864" height="1708"
+          poster="./img/v2/checkout-fulfilment-poster.png" aria-label="Switch from delivery to pickup and see store details">
+          <source src="./img/v2/checkout-fulfilment-and-pickup.mp4?v=c505fea2a4" type="video/mp4">
+        </video>
+      </div>
+      <div class="stores-view">
+        <h3>In iShop Admin, store teams can see pickup order counts and low-stock alerts for each location.</h3>
+        <a class="stores-preview" href="./img/v2/admin-stores-overview.png" aria-label="Open the full-size iShop Admin Stores screenshot">
+          <img src="./img/v2/admin-stores-overview.png" width="1073" height="797" loading="lazy"
+            alt="iShop Admin Stores table with pickup orders, total revenue, and low-stock alerts by location">
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section component-library" aria-labelledby="component-title">
+    <div class="section-copy">
+      <h2 id="component-title">UI kit</h2>
+      <p class="lead">The mobile UI kit covers product discovery, cart and checkout. These examples show how selection, pricing and order status work across the shopping flow.</p>
+    </div>
+    <a class="component-board" href="./img/v2/mobile-ui-kit.png" aria-label="Open the full-size iShop mobile component library">
+      <img class="component-board-overview" src="./img/v2/mobile-ui-kit.png" width="1200" height="800" loading="lazy"
+        alt="iShop mobile UI kit with product cards, cart items, icon states, checkout actions, product options, delivery and pickup, payment methods, iAsk, order progress, and pickup totals">
+      <div class="component-board-columns">
+        <img src="./img/v2/mobile-ui-kit-product.png" width="367" height="696" loading="lazy"
+          alt="Product cards, cart items, and icon states">
+        <img src="./img/v2/mobile-ui-kit-checkout.png" width="367" height="696" loading="lazy"
+          alt="Checkout actions, product options, delivery and pickup, and payment methods">
+        <img src="./img/v2/mobile-ui-kit-fulfilment.png" width="367" height="696" loading="lazy"
+          alt="iAsk, order progress, pickup location, and totals">
+      </div>
+    </a>
+  </section>
+
+  <section class="case-section impact" aria-labelledby="impact-title">
+    <h2 id="impact-title">Impact</h2>
+    <div class="lead">
+      <p>Online pickup orders are linked to the store selected at checkout. In iShop Admin, store teams can see pickup order counts and low-stock alerts for each location.</p>
+      <p>The mobile UI kit includes 200+ reusable components for product discovery, cart, and checkout. Checkout conversion rose 45% after the redesign. Across iShop, the user base grew 230% in six months.</p>
+    </div>
+  </section>
+</main>
 
 <div class="wrap">
-  <section style="padding: 80px 0;">
-    <div class="personas-header fade">
-      <h2>Project goal</h2>
-      <p class="lead">The core challenge was balancing two opposing user needs: merchants want creative flexibility, while consumers demand speed and simplicity.</p>
-    </div>
-  </section>
-
-  <section class="s-problems">
-    <div class="problems-card fade">
-      <div class="personas-header" style="margin-bottom:60px;">
-        <h2>Problems</h2>
-        <p class="lead" style="color:#9CA3AF;">User interviews and market research identified several key challenges faced by both merchants and consumers within the current e-commerce landscape.</p>
-      </div>
-      <div class="cards-3">
-        <div class="card-dark">
-          <div class="card-num">01</div>
-          <div class="card-title">Limited Brand Expression</div>
-          <p class="card-desc">Generic layouts leave little room for differentiation. Most templates prioritize function over identity.</p>
-        </div>
-        <div class="card-dark">
-          <div class="card-num">02</div>
-          <div class="card-title">Friction in Discovery & Checkout</div>
-          <p class="card-desc">Keyword-only search leaves users without style guidance. Complex flows then drive abandonment before purchase.</p>
-        </div>
-        <div class="card-dark">
-          <div class="card-num">03</div>
-          <div class="card-title">High Operational Complexity</div>
-          <p class="card-desc">Store setup requires technical knowledge most merchants don't have. Dependency on developers slows time-to-market.</p>
-        </div>
-      </div>
-      <h2 class="solutions-label">Solutions</h2>
-      <div class="cards-3" style="margin-bottom:0;">
-        <div class="card-light">
-          <div class="card-num">01</div>
-          <div class="card-title">Modular UI Framework</div>
-          <p class="card-desc">Components decouple structure from style, letting each storefront look distinct. Consistent patterns keep the system scalable.</p>
-        </div>
-        <div class="card-light">
-          <div class="card-num">02</div>
-          <div class="card-title">AI-Assisted Discovery & Checkout</div>
-          <p class="card-desc">iAsk surfaces products by intent, not just search terms. One-tap checkout then removes friction at the final step.</p>
-        </div>
-        <div class="card-light">
-          <div class="card-num">03</div>
-          <div class="card-title">Zero-Code Configuration</div>
-          <p class="card-desc">A guided setup gets stores live without writing code. Merchants stay focused on selling, not configuring.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="s-personas">
-    <div class="personas-header fade">
-      <h2>User Personas</h2>
-      <p class="lead">Based on user interviews and market research, three core personas were identified to represent the primary users of the platform: merchants, small business owners, and consumers.</p>
-    </div>
-    <div class="personas-grid">
-      <div class="persona-card fade">
-        <div class="persona-top">
-          <div class="persona-photo"><img src="img/persona-franzisca.webp" alt="Franzisca" loading="lazy"></div>
-          <div class="persona-meta">
-            <div class="persona-name">Franzisca, 32</div>
-            <div class="persona-role">Independent founder seeking a distinctive digital storefront.</div>
-          </div>
-        </div>
-        <div class="persona-body">
-          <div class="persona-sub">Emotional Drivers:</div>
-          <p>A sense of ownership, professional pride, and the need for market differentiation.</p>
-          <div class="persona-sub">Goals &amp; Needs:</div>
-          <ul>
-            <li>Construct a bespoke, visually compelling storefront.</li>
-            <li>Scalable brand growth through consistent visual storytelling.</li>
-            <li>Complete creative autonomy without technical dependencies.</li>
-          </ul>
-          <div class="persona-sub">Pain Points:</div>
-          <ul>
-            <li>Technical barriers to high-end design.</li>
-            <li>Rigid, cookie-cutter templates that dilute brand uniqueness.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="persona-card fade">
-        <div class="persona-top">
-          <div class="persona-photo"><img src="img/persona-joseph.webp" alt="Joseph" loading="lazy"></div>
-          <div class="persona-meta">
-            <div class="persona-name">Joseph, 43</div>
-            <div class="persona-role">Pragmatic business owner focused on operational efficiency.</div>
-          </div>
-        </div>
-        <div class="persona-body">
-          <div class="persona-sub">Emotional Drivers:</div>
-          <p>Confidence in self-management, speed-to-market, and operational autonomy.</p>
-          <div class="persona-sub">Goals &amp; Needs:</div>
-          <ul>
-            <li>Zero-to-one store launch with minimal lead time.</li>
-            <li>Implementation of an intuitive, turnkey e-commerce solution.</li>
-            <li>Frictionless inventory and order management.</li>
-          </ul>
-          <div class="persona-sub">Pain Points:</div>
-          <ul>
-            <li>Prohibitive costs of specialized technical resources.</li>
-            <li>Overwhelming complexity in traditional enterprise systems.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="persona-card fade">
-        <div class="persona-top">
-          <div class="persona-photo"><img src="img/persona-juan.webp" alt="Juan" loading="lazy"></div>
-          <div class="persona-meta">
-            <div class="persona-name">Juan, 25</div>
-            <div class="persona-role">Digital-native shopper prioritizing speed and flexibility.</div>
-          </div>
-        </div>
-        <div class="persona-body">
-          <div class="persona-sub">Emotional Drivers:</div>
-          <p>Security, convenience, and the joy of a frictionless discovery-to-purchase flow.</p>
-          <div class="persona-sub">Goals &amp; Needs:</div>
-          <ul>
-            <li>Conversational product discovery and one-tap purchasing.</li>
-            <li>Flexible fulfillment, including in-store pickup and home delivery.</li>
-            <li>Transparent tracking and secure checkout.</li>
-          </ul>
-          <div class="persona-sub">Pain Points:</div>
-          <ul>
-            <li>Rigid delivery options that don't fit a busy lifestyle.</li>
-            <li>Complicated checkout flows and hidden fulfillment steps.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="s-divider">
-    <div class="divider-frame fade">
-      <img src="./img/ideate.webp" alt="Ideate phase" loading="lazy">
-      <h2 class="divider-label">Ideate</h2>
-    </div>
-  </section>
-
-  <section class="s-styleguide">
-    <h2 class="fade">Styleguide</h2>
-
-    <div class="colors-row fade">
-      <div class="color-swatch" style="background:#1F1F1F;">
-        <div class="swatch-name">Primary</div>
-        <div class="swatch-hex">#1F1F1F</div>
-      </div>
-      <div class="color-swatch" style="background:#276BF6;">
-        <div class="swatch-name">Accent</div>
-        <div class="swatch-hex">#276BF6</div>
-      </div>
-      <div class="color-swatch" style="background:#FFFFFF; outline: 1px solid #E0E0E0;">
-        <div class="swatch-name" style="color:#1F1F1F;">White</div>
-        <div class="swatch-hex" style="color:rgba(0,0,0,0.45);">#FFFFFF</div>
-      </div>
-    </div>
-    <div class="type-card fade">
-      <div class="type-specimen">Aa</div>
-      <div>
-        <div class="type-name">SF Pro</div>
-        <div class="type-chars">
-          Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn<br>
-          Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz<br>
-          1 2 3 4 5 6 7 8 9 0 ! @ # € % ^ &amp; * ( ) = + ~ &lt; &gt; ? /
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="s-uikit">
-    <div class="uikit-header fade">
-      <h2>UI Kit</h2>
-      <p class="lead">Built for multi-tenant scalability, this modular UI kit supports rapid deployment while maintaining visual consistency. Standardized components—including buttons, forms, and product cards—reduce design overhead and enable flexible storefront configuration.</p>
-    </div>
-    <div class="uikit-img fade">
-      <img src="./img/uikit.webp" alt="UI Kit components" loading="lazy">
-    </div>
-  </section>
-
-  <section class="s-divider">
-    <div class="divider-frame fade">
-      <img src="./img/design.webp" alt="Design phase" loading="lazy">
-      <h2 class="divider-label">Design</h2>
-    </div>
-  </section>
-
-  <section class="s-discovery">
-    <div class="uikit-header fade">
-      <h2>Intuitive Discovery</h2>
-      <p class="lead">The homepage is structured to prioritize product discovery. A prominent search interface and contextual category filters reduce friction, enabling a seamless transition from landing to active browsing.</p>
-    </div>
-    <img class="fade" src="./img/screen-home.webp" alt="iSHOP home screen" style="width:100%; display:block; border-radius:20px;" loading="lazy">
-  </section>
-
-  <section class="s-feature">
-    <div class="uikit-header fade">
-      <h2>Category &amp; Filters</h2>
-      <p class="lead">To help users navigate large inventories efficiently, the category system combines structured entry points with flexible filtering options. This reduces decision fatigue and shortens the path to purchase.</p>
-    </div>
-    <div class="phones-row fade">
-      <div class="phone-frame"><img src="./img/screen-category.webp" alt="Category" loading="lazy"></div>
-      <div class="phone-frame"><img src="./img/screen-women.webp" alt="Women category" loading="lazy"></div>
-      <div class="phone-frame"><img src="./img/screen-filter.webp" alt="Filter panel" loading="lazy"></div>
-    </div>
-  </section>
-
-  <section class="s-product">
-    <div class="product-card fade">
-      <div class="feature-header" style="margin-bottom:40px;">
-        <h2 class="sm">Product Details</h2>
-        <p class="lead">The product detail page accelerates decision-making and reinforces trust. Key information is prioritized, while social proof and fulfillment transparency reduce hesitation. A "Buy Now" shortcut supports high-intent purchases.</p>
-      </div>
-      <div class="product-layout">
-        <div class="phones-row" style="justify-content:flex-start; margin-left:-30px;">
-          <div class="phone-frame"><img src="./img/screen-product-1.webp" alt="Product detail" loading="lazy"></div>
-          <div class="phone-frame"><img src="./img/screen-product-2.webp" alt="Product detail 2" loading="lazy"></div>
-        </div>
-        <div style="display:flex; flex-direction:column; gap:24px; flex-shrink:0; width:334px;">
-          <div style="display:flex; flex-direction:column; gap:12px;">
-            <p style="font-size:16px; font-weight:500; color:var(--black);">Optimized for Faster Decisions</p>
-            <div style="height:220px; border-radius:40px; background:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:16px;">
-              <img src="./img/product-icon.webp" alt="Security & Privacy" style="width:226px; object-fit:contain; display:block;" loading="lazy">
-              <p style="font-size:16px; font-weight:500; color:var(--black);">Security &amp; Privacy</p>
-            </div>
-          </div>
-          <div style="display:flex; flex-direction:column; gap:12px;">
-            <p style="font-size:16px; font-weight:500; color:var(--black);">Social Proof via Real User Feedback</p>
-            <div style="border-radius:40px; padding:32px; background:#fff;">
-              <div style="display:flex; gap:12px; align-items:flex-start;">
-                <img src="./img/avatar-emily.webp" alt="Emily M" style="width:40px; height:40px; border-radius:50%; object-fit:cover; flex-shrink:0;" loading="lazy">
-                <div>
-                  <div style="font-size:14px; font-weight:600; margin-bottom:4px;">Emily M</div>
-                  <div style="display:flex; gap:3px; margin-bottom:8px;">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
-                  </div>
-                  <div style="font-size:13px; color:var(--gray); line-height:1.55;">This jacket is surprisingly lightweight and perfect for layering. The boxy fit gives it a modern edge without looking oversized.</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="s-feature">
-    <div class="iask-layout fade">
-      <div class="phone-frame">
-        <video src="./img/screen-iask.mp4" muted loop playsinline preload="metadata" aria-label="iAsk AI assistant demo"></video>
-      </div>
-      <div class="iask-content">
-        <h2 class="sm">iAsk</h2>
-        <p class="lead">A conversational AI embedded in the shopping journey that drives conversion by turning intent into purchase-ready recommendations. It surfaces high-relevance products, balances personalization with business goals, and intelligently promotes inventory to optimize sell-through.</p>
-        <div class="iask-cards">
-          <div class="iask-card">
-            <div class="iask-card-title">Style this item</div>
-            <p class="iask-card-desc">Surfaces complementary picks for items users already own, increasing outfit completion rates and average basket size.</p>
-          </div>
-          <div class="iask-card">
-            <div class="iask-card-title">Build me an outfit</div>
-            <p class="iask-card-desc">Assembles full looks from a single prompt, driving multi-item purchases while aligning with user style preferences.</p>
-          </div>
-          <div class="iask-card">
-            <div class="iask-card-title">Find a gift</div>
-            <p class="iask-card-desc">Converts open-ended requests into high-confidence picks, prioritizing relevance and sell-through for targeted inventory.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="s-feature">
-    <div class="cart-layout fade">
-      <div class="store-phones">
-        <div class="phone-frame"><img src="./img/screen-cart.webp" alt="Cart" loading="lazy"></div>
-        <div class="phone-frame"><img src="./img/screen-checkout-delivery.webp" alt="Checkout — Delivery" loading="lazy"></div>
-      </div>
-      <div class="store-text">
-        <h2 class="sm">Cart &amp;<br>Checkout</h2>
-        <p class="lead">The cart prioritizes clarity and momentum, enabling effortless item management while supporting cross-sell opportunities. An adaptive Delivery/Pickup toggle preserves flexibility, while express payment options such as Apple Pay reduce friction and accelerate transactions.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="s-store">
-    <div class="store-layout fade">
-      <div class="store-text">
-        <h2>Store Locator</h2>
-        <p class="lead">From finding a nearby store to completing a pickup order, the flow removes the friction between browsing online and collecting in person.</p>
-      </div>
-      <div class="store-phones">
-        <div class="phone-frame"><img src="img/screen-store-detail.webp" alt="Store detail" loading="lazy"></div>
-        <div class="phone-frame"><img src="img/screen-checkout-pickup.webp" alt="Pickup" loading="lazy"></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="s-feature">
-    <div class="feature-header fade">
-      <h2 class="sm">Account Hub &amp;<br>Order Tracking</h2>
-      <p class="lead">The centralized profile interface that consolidates user assets, order history, and system preferences for effortless management, while providing a direct gateway to tailored tracking—featuring live maps for delivery and secure QR codes for pickup.</p>
-    </div>
-    <div class="phones-row fade">
-      <div class="phone-frame"><img src="./img/screen-account.webp" alt="Account" loading="lazy"></div>
-      <div class="phone-frame"><img src="./img/screen-order-delivery.webp" alt="Order tracking — delivery" loading="lazy"></div>
-      <div class="phone-frame"><img src="./img/screen-order-pickup.webp" alt="Order tracking — pickup" loading="lazy"></div>
-    </div>
-  </section>
-
-  <section class="s-dynamic">
-    <p class="dynamic-title fade">The system implements Dynamic Island notifications to provide ambient, real-time status updates for both delivery and pickup progress.</p>
-    <div class="fade" style="border-radius:80px; overflow:hidden; background:var(--light-bg); margin-top:48px;">
-      <img src="./img/dynamic-island.webp" alt="Dynamic Island" style="width:100%; display:block;" loading="lazy">
-    </div>
-  </section>
-
-  <section class="s-reflections">
-    <div class="reflections-header fade">
-      <h2>Reflections &amp;<br>Future Strategy</h2>
-      <div class="reflections-body">
-        <div class="reflections-item">
-          <span class="reflections-bullet">✳</span>
-          <span>Transitioning the UI Kit into a cross-platform Design Token system to ensure engineering alignment, faster iteration cycles, and scalable brand consistency.</span>
-        </div>
-        <div class="reflections-item">
-          <span class="reflections-bullet">✳</span>
-          <span>Evolving the Store Locator into a hybrid retail touchpoint — integrating real-time inventory, membership incentives, and localized engagement to strengthen the bridge between digital browsing and physical fulfillment.</span>
-        </div>
-        <div class="reflections-item">
-          <span class="reflections-bullet">✳</span>
-          <span>Evolving iAsk into a merchant-facing intelligence layer — using aggregated intent signals to inform assortment planning, surface demand gaps, and enable dynamic merchandising that connects consumer behaviour directly to inventory strategy.</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <section style="padding: 80px 0; text-align:center;">
     <h2 class="fade" style="margin-bottom:16px;">See more of my work</h2>
-    <p class="lead" style="max-width:600px; margin:0 auto 60px;">Explore more product design work — from a unified retail operations platform to AI-powered expense management.</p>
+    <p class="lead case-body" style="max-width:600px; margin:0 auto 60px;">Explore more product design work, from a unified retail operations platform to AI-powered expense management.</p>
     <div class="see-more-grid">
     <a class="fade" href="../ishop-admin/ishop-admin.html" style="display:inline-block; text-align:left; text-decoration:none; color:inherit; max-width:480px; width:100%;">
       <div style="border-radius:50px; overflow:hidden; background:var(--light-bg); margin-bottom:20px;">
         <img src="../img/portfolio2.webp" alt="iSHOP Admin" style="width:100%; display:block;" loading="lazy">
       </div>
-      <p style="font-size:14px; color:var(--gray); margin-bottom:8px;">To B · Web App · Admin Dashboard</p>
+      <p style="font-size:14px; color:var(--gray); margin-bottom:8px;">B2B · Web App · Admin Dashboard</p>
       <p style="font-size:28px; font-weight:500; color:var(--black);">Admin Redesign</p>
     </a>
     <a class="see-more-link fade" href="../velto/velto.html" style="display:inline-block; text-align:left; text-decoration:none; color:inherit; max-width:480px; width:100%;">
       <div style="border-radius:50px; overflow:hidden; background:#F5F5F7; margin-bottom:20px;">
         <img src="../img/velto.webp" alt="Velto AI-powered expense management" style="width:100%; display:block;" loading="lazy">
       </div>
-      <p style="font-size:14px; color:#7d8a99; margin-bottom:8px;">To B · Web App · Expense Management</p>
+      <p style="font-size:14px; color:#7d8a99; margin-bottom:8px;">B2B · Web App · Expense Management</p>
       <p style="font-size:28px; font-weight:500; color:var(--black);">Velto</p>
     </a>
     </div>
@@ -831,7 +404,6 @@
     entries.forEach(e => {
       if (e.isIntersecting) {
         e.target.classList.add('on');
-        e.target.querySelectorAll('video').forEach(v => v.play());
       }
     });
   }, { threshold: 0.06 });
@@ -842,5 +414,6 @@
 <script src="../js/ishop-cover-video.js?v=4" defer></script>
 <script src="../js/contact-footer.js?v=20261119-contact-copy-feedback" defer></script>
 <script src="../js/mobile-menu.js?v=20261126-single-menu-toggle" defer></script>
+<script src="./ishop-v2.js" defer></script>
 </body>
 </html>
